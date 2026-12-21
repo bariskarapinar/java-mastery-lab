@@ -1,7 +1,5 @@
 # Java Mastery Lab
 
-![Java Mastery Lab](./assets/java-mastery-banner.svg)
-
 ![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk) ![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Lessons](https://img.shields.io/badge/lessons-166-success) ![Examples](https://img.shields.io/badge/examples-runnable-brightgreen)
 
 > **A source-first, textbook-style Java curriculum.** Learn Java by understanding the idea, reading a carefully scoped example, running it, inspecting its output, and completing a practical exercise.
