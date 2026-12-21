@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+<title id="title">Java Mastery Lab</title><desc id="desc">A comprehensive Java learning curriculum with runnable examples.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#263b58"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f89820"/><stop offset="1" stop-color="#e76f00"/></linearGradient>
+</defs>
+<rect width="1600" height="420" rx="28" fill="url(#bg)"/>
+<circle cx="1340" cy="70" r="190" fill="#ffffff" opacity=".035"/><circle cx="1460" cy="390" r="250" fill="#ffffff" opacity=".035"/>
+<path d="M95 95h155v225H95z" rx="12" fill="#f5f7fb" opacity=".96"/><path d="M112 115h121v10H112zm0 28h121v8H112zm0 25h90v8h-90zm0 33h121v7H112zm0 25h106v7H112zm0 25h121v7H112z" fill="#24364b" opacity=".75"/><path d="M174 95v225" stroke="#f89820" stroke-width="7"/>
+<path d="M275 130c45-40 92-40 137 0v160c-45-40-92-40-137 0z" fill="none" stroke="url(#accent)" stroke-width="9" stroke-linejoin="round"/><path d="M412 130c45-40 92-40 137 0v160c-45-40-92-40-137 0z" fill="none" stroke="url(#accent)" stroke-width="9" stroke-linejoin="round"/><path d="M412 130v160" stroke="#f89820" stroke-width="5"/>
+<text x="620" y="175" font-family="Inter,Arial,sans-serif" font-size="62" font-weight="800" fill="#ffffff">JAVA MASTERY LAB</text>
+<text x="622" y="233" font-family="Inter,Arial,sans-serif" font-size="27" fill="#d7e2f1">A textbook-style journey from fundamentals to professional Java</text>
+<rect x="622" y="277" width="290" height="48" rx="24" fill="#f89820"/><text x="767" y="309" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="700" fill="#111827">166 RUNNABLE LESSONS</text>
+<text x="945" y="307" font-family="Inter,Arial,sans-serif" font-size="20" fill="#d7e2f1">Java 21 · Source-first · Practice-driven</text>
+</svg>
